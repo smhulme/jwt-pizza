@@ -1,0 +1,20 @@
+HttpRequestResponse{httpRequest=POST /api/franchise HTTP/1.1
+Host: pizza-service.smhulme.click
+User-Agent: pentest
+Content-Type: application/json
+Content-Length: 67
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwibmFtZSI6IuW4uOeUqOWQjeWtlyIsImVtYWlsIjoiYUBqd3QuY29tIiwicm9sZXMiOlt7InJvbGUiOiJhZG1pbiJ9XSwiaWF0IjoxNzk2Njk2Mzk1fQ.<REDACTED_SIGNATURE>
+Connection: close
+
+{"name":"pentest franchise","admins":[{"email":"pentest@jwt.com"}]}, httpResponse=HTTP/2 200 OK
+Date: Tue, 08 Dec 2026 02:24:44 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 92
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE
+Access-Control-Allow-Headers: Content-Type, Authorization
+Access-Control-Allow-Credentials: true
+Etag: W/"5c-uR5wWHhCzp6IO3azwETsOFuQomU"
+
+{"name":"pentest franchise","admins":[{"email":"pentest@jwt.com","id":2,"name":"0"}],"id":2}, messageAnnotations=Annotations{comment='', highlightColor=NONE}}

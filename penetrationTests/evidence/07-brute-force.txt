@@ -1,0 +1,23 @@
+Brute-force login test against PUT /api/auth (10 rapid attempts, wrong passwords):
+
+$ for pw in wrong1 wrong2 ... wrong10; do PUT /api/auth {"email":"a@jwt.com","password":"$pw"}; done
+
+HTTP/2 404
+HTTP/2 404
+HTTP/2 404
+HTTP/2 404
+HTTP/2 404
+HTTP/2 404
+HTTP/2 404
+HTTP/2 404
+HTTP/2 404
+HTTP/2 404
+
+10 attempts completed in ~12 seconds (~1.2s each, mostly network latency).
+No rate limiting, no account lockout, no delay increase, no CAPTCHA.
+A Burp Intruder tab ("pentest brute force") was also staged with the same request
+with a §password§ payload position.
+
+(One representative failed-login response, captured via Burp:)
+httpResponse=HTTP/2 404 Not Found
+{"message":"unknown user"}

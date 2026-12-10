@@ -1,0 +1,20 @@
+HttpRequestResponse{httpRequest=PUT /api/user/1 HTTP/1.1
+Host: pizza-service.smhulme.click
+User-Agent: pentest
+Content-Type: application/json
+Content-Length: 74
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwibmFtZSI6IuW4uOeUqOWQjeWtlyIsImVtYWlsIjoiYUBqd3QuY29tIiwicm9sZXMiOlt7InJvbGUiOiJhZG1pbiJ9XSwiaWF0IjoxNzk2Njk2Mzk1fQ.<REDACTED_SIGNATURE>
+Connection: close
+
+{"name":"\u5e38\u7528\u540d\u5b57","email":"a@jwt.com","password":"admin"}, httpResponse=HTTP/2 200 OK
+Date: Tue, 08 Dec 2026 02:22:09 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 304
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE
+Access-Control-Allow-Headers: Content-Type, Authorization
+Access-Control-Allow-Credentials: true
+Etag: W/"130-nM6ukbGHR5aTSDliwj0is0Ls8AU"
+
+{"user":{"id":1,"name":"å¸¸ç¨åå­","email":"a@jwt.com","roles":[{"role":"admin"}]},"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwibmFtZSI6IuW4uOeUqOWQjeWtlyIsImVtYWlsIjoiYUBqd3QuY29tIiwicm9sZXMiOlt7InJvbGUiOiJhZG1pbiJ9XSwiaWF0IjoxNzk2Njk2NTI5fQ.<REDACTED_SIGNATURE>"}, messageAnnotations=Annotations{comment='', highlightColor=NONE}}
